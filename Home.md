@@ -27,7 +27,7 @@ git clone https://github.com/yoon5450/BEM-Navigator.git
 
 ### 2. Extension 실행
 
-- 확장 개발 호스트로 실행 ( 로그 확인 가능 )
+### 확장 개발 호스트로 실행 ( 로그 확인 가능 )
 **프로젝트 루트에서 실행**
 
 1. 프로젝트 dependency 설치
@@ -44,7 +44,7 @@ npm run watch:esbuild
 
 4. 개발자 확장 호스트 실행 확인
 
-- VSCode에 설치해 실행
+### VSCode에 설치해 실행
 
 **방법 A — 명령어로 설치**
 ```bash
