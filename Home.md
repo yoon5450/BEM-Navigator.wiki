@@ -17,15 +17,12 @@ Vue / Pug / HTML 파일에서 BEM 클래스명을 클릭하면,
 
 ## 설치 방법
 
-### 1. 프로젝트 clone
+### 0. 프로젝트 clone
 
-테스트를 위해 해당 extension 프로젝트를 clone 받아야 합니다.
+설치를 위해 해당 extension 프로젝트를 clone 받아야 합니다.
 ```bash
 git clone https://github.com/yoon5450/BEM-Navigator.git
 ```
-
-
-### 2. Extension 실행
 
 ### 확장 개발 호스트로 실행 ( 로그 확인 가능 )
 **프로젝트 루트에서 실행**
